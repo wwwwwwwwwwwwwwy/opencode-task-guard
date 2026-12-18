@@ -1,0 +1,10 @@
+dist/
+build/
+*.exe
+*.pdb
+*.log
+*.user
+.vs/
+.idea/
+*.zip
+!docs/**/*.png
